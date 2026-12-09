@@ -1,0 +1,12 @@
+* text=auto
+
+# Скрипты должны иметь LF, иначе bash на macOS ругается на CRLF.
+*.sh text eol=lf
+build.sh text eol=lf
+
+# Исходники и проектные файлы — тоже LF.
+*.m text eol=lf
+*.h text eol=lf
+*.json text eol=lf
+*.plist text eol=lf
+*.pbxproj text eol=lf

@@ -1,0 +1,19 @@
+# Сборка
+build/
+
+# Скачиваемый бинарник Xray и его лицензия (см. scripts/fetch-xray.sh)
+Resources/xray
+Resources/LICENSE.xray
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.xccheckout
+*.xcscmblueprint
+
+# macOS
+.DS_Store
+
+# Временные проверки
+.tools/

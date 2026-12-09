@@ -1,0 +1,323 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0000000000000000000030 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000010 /* main.m */; };
+		1A0000000000000000000031 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000012 /* AppDelegate.m */; };
+		1A0000000000000000000032 /* MainWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000014 /* MainWindowController.m */; };
+		1A0000000000000000000033 /* Server.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000016 /* Server.m */; };
+		1A0000000000000000000034 /* SubscriptionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000018 /* SubscriptionManager.m */; };
+		1A0000000000000000000035 /* XrayConfigBuilder.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000001A /* XrayConfigBuilder.m */; };
+		1A0000000000000000000036 /* XrayProcessController.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000001C /* XrayProcessController.m */; };
+		1A0000000000000000000037 /* SystemProxyManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000001E /* SystemProxyManager.m */; };
+		1A0000000000000000000038 /* Utils.m in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000020 /* Utils.m */; };
+		1A0000000000000000000039 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000023 /* Cocoa.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A0000000000000000000003 /* XrayVPN.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = XrayVPN.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A0000000000000000000010 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		1A0000000000000000000011 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		1A0000000000000000000012 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		1A0000000000000000000013 /* MainWindowController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MainWindowController.h; sourceTree = "<group>"; };
+		1A0000000000000000000014 /* MainWindowController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MainWindowController.m; sourceTree = "<group>"; };
+		1A0000000000000000000015 /* Server.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Server.h; sourceTree = "<group>"; };
+		1A0000000000000000000016 /* Server.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Server.m; sourceTree = "<group>"; };
+		1A0000000000000000000017 /* SubscriptionManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SubscriptionManager.h; sourceTree = "<group>"; };
+		1A0000000000000000000018 /* SubscriptionManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SubscriptionManager.m; sourceTree = "<group>"; };
+		1A0000000000000000000019 /* XrayConfigBuilder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = XrayConfigBuilder.h; sourceTree = "<group>"; };
+		1A000000000000000000001A /* XrayConfigBuilder.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = XrayConfigBuilder.m; sourceTree = "<group>"; };
+		1A000000000000000000001B /* XrayProcessController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = XrayProcessController.h; sourceTree = "<group>"; };
+		1A000000000000000000001C /* XrayProcessController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = XrayProcessController.m; sourceTree = "<group>"; };
+		1A000000000000000000001D /* SystemProxyManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SystemProxyManager.h; sourceTree = "<group>"; };
+		1A000000000000000000001E /* SystemProxyManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SystemProxyManager.m; sourceTree = "<group>"; };
+		1A000000000000000000001F /* Utils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Utils.h; sourceTree = "<group>"; };
+		1A0000000000000000000020 /* Utils.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Utils.m; sourceTree = "<group>"; };
+		1A0000000000000000000021 /* Constants.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Constants.h; sourceTree = "<group>"; };
+		1A0000000000000000000022 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A0000000000000000000023 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A0000000000000000000041 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000000000000000000039 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000000000000000000004 = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000006 /* src */,
+				1A0000000000000000000007 /* Resources */,
+				1A0000000000000000000008 /* Frameworks */,
+				1A0000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000003 /* XrayVPN.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000006 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000010 /* main.m */,
+				1A0000000000000000000011 /* AppDelegate.h */,
+				1A0000000000000000000012 /* AppDelegate.m */,
+				1A0000000000000000000013 /* MainWindowController.h */,
+				1A0000000000000000000014 /* MainWindowController.m */,
+				1A0000000000000000000015 /* Server.h */,
+				1A0000000000000000000016 /* Server.m */,
+				1A0000000000000000000017 /* SubscriptionManager.h */,
+				1A0000000000000000000018 /* SubscriptionManager.m */,
+				1A0000000000000000000019 /* XrayConfigBuilder.h */,
+				1A000000000000000000001A /* XrayConfigBuilder.m */,
+				1A000000000000000000001B /* XrayProcessController.h */,
+				1A000000000000000000001C /* XrayProcessController.m */,
+				1A000000000000000000001D /* SystemProxyManager.h */,
+				1A000000000000000000001E /* SystemProxyManager.m */,
+				1A000000000000000000001F /* Utils.h */,
+				1A0000000000000000000020 /* Utils.m */,
+				1A0000000000000000000021 /* Constants.h */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000007 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000022 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000008 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000023 /* Cocoa.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A0000000000000000000002 /* XrayVPN */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A0000000000000000000051 /* Build configuration list for PBXNativeTarget "XrayVPN" */;
+			buildPhases = (
+				1A0000000000000000000040 /* Sources */,
+				1A0000000000000000000041 /* Frameworks */,
+				1A0000000000000000000042 /* Resources */,
+				1A0000000000000000000043 /* Copy xray and sign */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = XrayVPN;
+			productName = XrayVPN;
+			productReference = 1A0000000000000000000003 /* XrayVPN.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0940;
+				ORGANIZATIONNAME = XrayVPN;
+				TargetAttributes = {
+					1A0000000000000000000002 = {
+						CreatedOnToolsVersion = 9.4;
+					};
+				};
+			};
+			buildConfigurationList = 1A0000000000000000000050 /* Build configuration list for PBXProject "XrayVPN" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				en,
+				Base,
+			);
+			mainGroup = 1A0000000000000000000004;
+			productRefGroup = 1A0000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A0000000000000000000002 /* XrayVPN */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A0000000000000000000042 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1A0000000000000000000043 /* Copy xray and sign */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Copy xray and sign";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nSRC=\"${SRCROOT}/Resources/xray\"\nif [ ! -f \"$SRC\" ]; then\n  echo \"error: Resources/xray not found. Run scripts/fetch-xray.sh first.\" >&2\n  exit 1\nfi\nDEST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/xray\"\n/bin/cp \"$SRC\" \"$DEST\"\n/bin/chmod 755 \"$DEST\"\n/usr/bin/codesign --force --deep --sign - \"${TARGET_BUILD_DIR}/${WRAPPER_NAME}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0000000000000000000040 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000000000000000000030 /* main.m in Sources */,
+				1A0000000000000000000031 /* AppDelegate.m in Sources */,
+				1A0000000000000000000032 /* MainWindowController.m in Sources */,
+				1A0000000000000000000033 /* Server.m in Sources */,
+				1A0000000000000000000034 /* SubscriptionManager.m in Sources */,
+				1A0000000000000000000035 /* XrayConfigBuilder.m in Sources */,
+				1A0000000000000000000036 /* XrayProcessController.m in Sources */,
+				1A0000000000000000000037 /* SystemProxyManager.m in Sources */,
+				1A0000000000000000000038 /* Utils.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A0000000000000000000052 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		1A0000000000000000000053 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		1A0000000000000000000054 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.xrayvpn;
+				PRODUCT_NAME = XrayVPN;
+				WRAPPER_EXTENSION = app;
+			};
+			name = Debug;
+		};
+		1A0000000000000000000055 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.13;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.xrayvpn;
+				PRODUCT_NAME = XrayVPN;
+				WRAPPER_EXTENSION = app;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A0000000000000000000050 /* Build configuration list for PBXProject "XrayVPN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000052 /* Debug */,
+				1A0000000000000000000053 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A0000000000000000000051 /* Build configuration list for PBXNativeTarget "XrayVPN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000054 /* Debug */,
+				1A0000000000000000000055 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A0000000000000000000001 /* Project object */;
+}
